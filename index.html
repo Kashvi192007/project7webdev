@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Star Events - Event Management</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f7f7;
+        }
+
+        header {
+            background: #3b5998;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        h2 {
+            color: #3b5998;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        img {
+            width: 100%;
+            max-width: 550px;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #3b5998;
+            color: white;
+            padding: 10px 16px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .button:hover {
+            background: #2d4373;
+        }
+
+        .testimony-box {
+            background: #eef1f5;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            background: #3b5998;
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Star Events Management</h1>
+        <p>Creating unforgettable experiences for every occasion.</p>
+    </header>
+
+    <!-- Event List Section -->
+    <section>
+        <h2>Our Events</h2>
+        <p>We plan and manage all types of events with perfection.</p>
+
+        <ul>
+            <li>Wedding Planning & Decoration</li>
+            <li>Corporate Events & Conferences</li>
+            <li>Birthday & Anniversary Celebrations</li>
+            <li>Live Concerts & Cultural Events</li>
+            <li>Product Launches</li>
+        </ul>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPdEOKHVsc7ec7YN5WZZ0vd0Vv7hA0VQPVsA&s" alt="Event Image">
+    </section>
+
+    <!-- Booking Information Section -->
+    <section>
+        <h2>Booking Information</h2>
+        <p>Planning an event? We are here to make it memorable!</p>
+
+        <p><strong>Email:</strong> kashvi@gmail.com</p>
+        <p><strong>Phone:</strong> 8273147114</p>
+
+        <a href="https://www.example.com/bookevent" class="button" target="_blank">Book an Event</a>
+
+        <img src="data:image/jpeg;base64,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" alt="Booking Image">
+    </section>
+
+    <!-- Testimonials Section -->
+    <section>
+        <h2>Client Testimonials</h2>
+
+        <div class="testimony-box">
+            <p>"Star Events made our wedding magical! Everything was perfectly organized."  
+               <strong>- Priya & Arjun</strong></p>
+        </div>
+
+        <div class="testimony-box">
+            <p>"Our corporate annual meet was handled so professionally. Highly recommended!"  
+               <strong>- TechWave Pvt. Ltd.</strong></p>
+        </div>
+
+        <div class="testimony-box">
+            <p>"Great decoration and excellent time management. Loved the service!"  
+               <strong>- Samantha R.</strong></p>
+        </div>
+
+        <img src="https://img.freepik.com/free-photo/pleased-handsome-male-customer-show-thumb-up-approval_176420-17945.jpg?semt=ais_hybrid&w=740&q=80" alt="Testimonial Image">
+    </section>
+
+    <footer>
+        © 2025 Star Events Management. All rights reserved.
+    </footer>
+
+</body>
+</html>
